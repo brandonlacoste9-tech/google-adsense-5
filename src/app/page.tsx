@@ -112,6 +112,23 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Footer */}
+      <footer className="bg-white py-12 border-t border-slate-200 mt-20">
+        <div className="container px-6 mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+          <div className="flex items-center gap-2">
+            <TrendingUp size={20} className="text-wealth" />
+            <span className="font-black tracking-tighter uppercase text-vault">Monetize<span className="text-wealth">Pro</span></span>
+          </div>
+          <div className="flex gap-6 text-[10px] font-black uppercase tracking-widest text-slate-400">
+            <Link href="/privacy" className="hover:text-wealth transition-colors">Privacy Policy</Link>
+            <Link href="/terms" className="hover:text-wealth transition-colors">Terms of Service</Link>
+            <Link href="/disclaimer" className="hover:text-wealth transition-colors">Disclaimer</Link>
+            <Link href="/contact" className="hover:text-wealth transition-colors">Contact</Link>
+          </div>
+          <p className="text-[10px] text-slate-400 font-bold tracking-widest uppercase">© 2026 Monetize Pro Analytics</p>
+        </div>
+      </footer>
     </main>
   );
 }
