@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-wealth: #059669; /* Emerald 600 */
+  --color-wealth-dark: #065f46; /* Emerald 800 */
+  --color-wealth-light: #34d399; /* Emerald 400 */
+  --color-vault: #0f172a; /* Slate 900 */
+  --color-gold: #fbbf24; /* Amber 400 */
+  --color-paper: #f8fafc; /* Slate 50 */
+}
+
+@layer base {
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-vault);
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer utilities {
+  .btn-wealth {
+    @apply bg-wealth text-white px-8 py-4 font-black uppercase tracking-widest text-xs hover:bg-wealth-dark transition-all shadow-xl hover:shadow-wealth/20;
+  }
+  
+  .glass-card {
+    @apply bg-white/80 backdrop-blur-md border border-slate-200 shadow-xl;
+  }
+}
