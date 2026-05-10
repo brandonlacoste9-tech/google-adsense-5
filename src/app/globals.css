@@ -4,15 +4,15 @@
   --color-wealth: #059669; /* Emerald 600 */
   --color-wealth-dark: #065f46; /* Emerald 800 */
   --color-wealth-light: #34d399; /* Emerald 400 */
-  --color-vault: #0f172a; /* Slate 900 */
+  --color-vault: #020617; /* Slate 950 (Dark Background) */
   --color-gold: #fbbf24; /* Amber 400 */
-  --color-paper: #f8fafc; /* Slate 50 */
+  --color-paper: #0f172a; /* Slate 900 (Slightly lighter dark) */
 }
 
 @layer base {
   body {
-    background-color: var(--color-paper);
-    color: var(--color-vault);
+    background-color: var(--color-vault);
+    color: #f8fafc;
     font-family: system-ui, -apple-system, sans-serif;
   }
 }

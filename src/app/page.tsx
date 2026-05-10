@@ -5,11 +5,11 @@ export default function Home() {
   return (
     <main className="min-h-screen bg-paper pb-32">
       {/* Navigation */}
-      <nav className="py-6 border-b border-slate-200 bg-white">
+      <nav className="py-6 border-b border-slate-800 bg-vault">
         <div className="container px-6 mx-auto flex justify-between items-center">
           <div className="flex items-center gap-2">
-            <TrendingUp size={24} className="text-wealth" />
-            <span className="font-black tracking-tighter text-xl uppercase text-vault">Monetize<span className="text-wealth">Pro</span></span>
+            <TrendingUp size={24} className="text-wealth-light" />
+            <span className="font-black tracking-tighter text-xl uppercase text-white">Monetize<span className="text-wealth-light">Pro</span></span>
           </div>
           <div className="hidden md:flex gap-8 text-[10px] font-black uppercase tracking-[0.2em] text-slate-500">
             <span className="hover:text-wealth cursor-pointer transition-colors">Yield Strategies</span>
@@ -21,16 +21,16 @@ export default function Home() {
       </nav>
 
       {/* Hero */}
-      <header className="py-32 bg-white relative overflow-hidden border-b border-slate-200">
-        <div className="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-wealth/5 to-transparent pointer-events-none" />
+      <header className="py-32 bg-vault relative overflow-hidden border-b border-slate-800">
+        <div className="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-wealth/10 to-transparent pointer-events-none" />
         <div className="container px-6 mx-auto relative z-10">
           <div className="max-w-3xl">
             <span className="text-wealth font-black uppercase tracking-[0.3em] text-[10px] mb-6 block flex items-center gap-2">
               <ShieldCheck size={14} /> Google AdSense Certified Strategy
             </span>
-            <h1 className="text-6xl md:text-8xl font-black uppercase tracking-tighter mb-8 leading-[0.9] text-vault">
+            <h1 className="text-6xl md:text-8xl font-black uppercase tracking-tighter mb-8 leading-[0.9] text-white">
               Scale Your <br />
-              <span className="text-wealth italic">Digital Yield.</span>
+              <span className="text-wealth-light italic">Digital Yield.</span>
             </h1>
             <p className="text-xl text-slate-500 mb-12 leading-relaxed font-medium">
               We teach institutional-grade strategies for generating passive income through Google AdSense. Learn how to build high-authority web assets that attract premium CPMs.
@@ -46,8 +46,8 @@ export default function Home() {
       <section className="py-24">
         <div className="container px-6 mx-auto">
           <div className="text-center mb-20">
-            <h2 className="text-4xl font-black uppercase tracking-tighter text-vault mb-4">The Institutional Approach</h2>
-            <p className="text-slate-500 max-w-2xl mx-auto">Most publishers fail because they build generic blogs. We build highly specific, deep-intelligence terminals that advertisers pay top dollar to appear on.</p>
+            <h2 className="text-4xl font-black uppercase tracking-tighter text-white mb-4">The Institutional Approach</h2>
+            <p className="text-slate-400 max-w-2xl mx-auto">Most publishers fail because they build generic blogs. We build highly specific, deep-intelligence terminals that advertisers pay top dollar to appear on.</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -56,12 +56,12 @@ export default function Home() {
               { icon: BarChart3, title: "Traffic Arbitrage", desc: "Leverage programmatic SEO and semantic clustering to capture high-intent, high-RPM search queries." },
               { icon: DollarSign, title: "Yield Optimization", desc: "Master AdSense placement algorithms. Use sticky sidebars, anchor ads, and strategic in-article nodes for maximum CTR." }
             ].map((item, i) => (
-              <div key={i} className="glass-card p-10 group hover:-translate-y-2 transition-transform cursor-pointer">
-                <div className="w-14 h-14 bg-slate-100 rounded-full flex items-center justify-center text-vault mb-8 group-hover:bg-wealth group-hover:text-white transition-colors shadow-inner">
+              <div key={i} className="glass-card bg-paper/50 border-slate-800 p-10 group hover:-translate-y-2 transition-transform cursor-pointer">
+                <div className="w-14 h-14 bg-slate-800 rounded-full flex items-center justify-center text-white mb-8 group-hover:bg-wealth group-hover:text-white transition-colors shadow-inner">
                   <item.icon size={24} />
                 </div>
-                <h3 className="text-xl font-black uppercase tracking-tight text-vault mb-4">{item.title}</h3>
-                <p className="text-slate-500 leading-relaxed text-sm">{item.desc}</p>
+                <h3 className="text-xl font-black uppercase tracking-tight text-white mb-4">{item.title}</h3>
+                <p className="text-slate-400 leading-relaxed text-sm">{item.desc}</p>
               </div>
             ))}
           </div>
@@ -114,19 +114,19 @@ export default function Home() {
       </section>
 
       {/* Footer */}
-      <footer className="bg-white py-12 border-t border-slate-200 mt-20">
+      <footer className="bg-vault py-12 border-t border-slate-800 mt-20">
         <div className="container px-6 mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
           <div className="flex items-center gap-2">
-            <TrendingUp size={20} className="text-wealth" />
-            <span className="font-black tracking-tighter uppercase text-vault">Monetize<span className="text-wealth">Pro</span></span>
+            <TrendingUp size={20} className="text-wealth-light" />
+            <span className="font-black tracking-tighter uppercase text-white">Monetize<span className="text-wealth-light">Pro</span></span>
           </div>
           <div className="flex gap-6 text-[10px] font-black uppercase tracking-widest text-slate-400">
-            <Link href="/privacy" className="hover:text-wealth transition-colors">Privacy Policy</Link>
-            <Link href="/terms" className="hover:text-wealth transition-colors">Terms of Service</Link>
-            <Link href="/disclaimer" className="hover:text-wealth transition-colors">Disclaimer</Link>
-            <Link href="/contact" className="hover:text-wealth transition-colors">Contact</Link>
+            <Link href="/privacy" className="hover:text-wealth-light transition-colors">Privacy Policy</Link>
+            <Link href="/terms" className="hover:text-wealth-light transition-colors">Terms of Service</Link>
+            <Link href="/disclaimer" className="hover:text-wealth-light transition-colors">Disclaimer</Link>
+            <Link href="/contact" className="hover:text-wealth-light transition-colors">Contact</Link>
           </div>
-          <p className="text-[10px] text-slate-400 font-bold tracking-widest uppercase">© 2026 Monetize Pro Analytics</p>
+          <p className="text-[10px] text-slate-500 font-bold tracking-widest uppercase">© 2026 Monetize Pro Analytics</p>
         </div>
       </footer>
     </main>
